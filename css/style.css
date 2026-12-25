@@ -1482,6 +1482,46 @@ textarea:focus-visible {
 }
 
 
+/* Homepage Project Showcase captions */
+
+#project-showcase h2 {
+  margin-bottom: 12px;
+}
+
+#project-showcase .showcase-subtitle {
+  max-width: 650px;
+  margin: 0 auto 32px;
+  color: #5f5f5f;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+#project-showcase .showcase-project {
+  min-width: 0;
+  text-align: center;
+}
+
+#project-showcase .showcase-project h3 {
+  margin-top: 16px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+#project-showcase .showcase-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #a87026;
+  font-size: 15px;
+  line-height: 1.6;
+  text-underline-offset: 4px;
+}
+
+#project-showcase .showcase-link:hover,
+#project-showcase .showcase-link:focus-visible {
+  text-decoration-thickness: 2px;
+}
+
 /* Google Reviews Section */
 
 .google-reviews-section {
